@@ -12,19 +12,7 @@ A personal collection of custom ad-blocking filter rules and scriptlets for webs
 
 ## How to install
 
-These rules are intended for Brave's built-in ad blocker and compatible uBlock Origin installations.
-
-1. Open the filter file for the website you want to customize.
-2. Copy the filter rules.
-3. Open your ad blocker's custom filters settings.
-   - **Brave:** Open `brave://settings/shields/filters` and locate the custom filters section.
-   - **uBlock Origin:** Open the Dashboard and select **My filters**.
-4. Paste the rules and save your changes.
-5. Reload the website.
-
-Compatibility may vary depending on the browser, ad blocker version, and changes made by the website.
-
----
+Follow this [Guide](https://github.com/peteramir/Shadow-scriptlets/blob/main/How_to_use_scriptlets.md)
 
 ## My Story
 
@@ -48,6 +36,6 @@ If a filter stops working or causes a website to behave unexpectedly, feel free 
 
 ## Author
 
-Developed and maintained by [Shadow (peteramir)](https://github.com/peteramir).
+Developed and maintained by [Shadow](https://github.com/peteramir).
 
 You can contact me on [Telegram](https://t.me/username309x).
