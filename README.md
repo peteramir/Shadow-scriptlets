@@ -7,6 +7,12 @@
 "Experiencing interruptions?"
 but I don't like to upload it to not get patched ( to make it server-sided ) because I use it everyday.
 
+I also have a scriptlet for spotify Desktop but I don't want to get an DCMA notice.
+
+<hr>
+
+### My story
+
 I used to write my own scriptlet filter rules in Brave Desktop ( ublock origin filter rules ) to skipp Anti-Adblockers, countdown... etc.
 
 I used to follow: [uBlockOrigin subreddit](https://www.reddit.com/r/uBlockOrigin/) and was wondering how admins can write these filter rules and used to write my own scriptlets 5 months ago untill I decided to make this repo.
