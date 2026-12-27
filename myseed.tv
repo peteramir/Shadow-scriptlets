@@ -1,0 +1,2 @@
+myseed.tv##+js(set-constant, countdown.settings.seconds, 0)
+myseed.tv##+js(set-constant, countdown.settings.smooth, true)
