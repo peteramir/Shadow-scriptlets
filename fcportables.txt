@@ -11,3 +11,16 @@ fcportables.com##+js(aopr, setupAd)
 ||pagead2.googlesyndication.com/pagead/show_ads.js$domain=fcportables.com
 ||www.fcportables.com/n6in7p/f52f7011$domain=fcportables.com
 ||www.fcportables.com/n6in7p/*$domain=fcportables.com
+@@||flacdownloader.com/ads.js$1p
+@@||flacdownloader.com^$generichide
+flacdownloader.com#@#.adsbox
+flacdownloader.com#@#.ad-placement
+flacdownloader.com#@#.doubleclick
+flacdownloader.com#@#.ad-placeholder
+flacdownloader.com#@#.adsense
+flacdownloader.com#@#.pub_300x250
+flacdownloader.com#@#.banner-ad
+flacdownloader.com#@#.div.w-full
+flacdownloader.com##+js(user-flac-fix.js)
+flacdownloader.com##+js(user-FLAC-show-more.js)
+flacdownloader.com##+js(user-no-refresh-on-return.js)
