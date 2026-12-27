@@ -1,4 +1,5 @@
 1- Install [Brave Desktop](https://brave.com/download/)
+
 2- Tap on the Red lion icon -> Tap on "filter lists".
 
 <img src="https://github.com/peteramir/Shadow-scriptlets/blob/main/How_to_use_scriptlets_1.png" alt="How_to_use_scriptlets_1">
