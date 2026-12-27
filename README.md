@@ -38,4 +38,6 @@ If a filter stops working or causes a website to behave unexpectedly, feel free 
 
 Developed and maintained by [Shadow](https://github.com/peteramir).
 
+My other [userscripts](https://greasyfork.org/en/users/1365602-masterme).
+
 You can contact me on [Telegram](https://t.me/username309x).
