@@ -1,0 +1,13 @@
+fcportables.com##+js(aopr, content_cosmetic)
+fcportables.com##+js(aeld, load, PCFET0NUWVBFIGh0bWw)
+fcportables.com##+js(aeld, load, contentWindow.location)
+fcportables.com##+js(aeld, load, setupAd)
+fcportables.com##+js(aopr, setupAd)
+||pagead2.googlesyndication.com/pagead/show_ads.js$domain=fcportables.com
+||www.googletagservices.com/tag/js/gpt.js$domain=fcportables.com
+||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=fcportables.com
+||pagead2.googlesyndication.com/pagead/show_ads.js$domain=fcportables.com||www.googletagservices.com/tag/js/gpt.js$domain=fcportables.com
+||securepubads.g.doubleclick.net/tag/js/gpt.js$domain=fcportables.com
+||pagead2.googlesyndication.com/pagead/show_ads.js$domain=fcportables.com
+||www.fcportables.com/n6in7p/f52f7011$domain=fcportables.com
+||www.fcportables.com/n6in7p/*$domain=fcportables.com
