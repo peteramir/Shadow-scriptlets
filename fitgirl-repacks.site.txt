@@ -1,0 +1,2 @@
+fitgirl-repacks.site##.jetpack-subscribe-modal
+||fitgirl-repacks.site/wp-content/plugins/jetpack/modules/subscriptions/subscribe-modal/subscribe-modal.js$script
