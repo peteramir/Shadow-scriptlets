@@ -26,7 +26,7 @@ One of my first attempts to help the community was in [this Reddit discussion](h
 
 I have successfully written a custom scriptlet to bypass the 8-second SABR playback delay on YouTube Desktop when using an ad blocker, associated with the well-known "Experiencing interruptions?" message.
 
-Since I rely on this scriptlet daily, I have decided to keep it private.
+Since I rely on this scriptlet daily, I have decided to keep it private. ( I use it on youtube morphe on my Android phone , checkout ES6 spoofing: [here](https://github.com/MorpheApp/morphe-patches/issues/5694) )
 
 I have also written a custom scriptlet for Spotify Desktop, which I have chosen not to publish due to concerns about potential DMCA notices.
 
